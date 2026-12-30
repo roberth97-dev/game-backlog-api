@@ -1,0 +1,13 @@
+# entorno virtual
+venv/
+.venv/
+
+# variables de entorno y secretos (NUNCA subir a GitHub)
+.env
+
+# archivos temporales de Python
+__pycache__/
+*.py[cod]
+
+# configuración local de VS Code
+.vscode/
